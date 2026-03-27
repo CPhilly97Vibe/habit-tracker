@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Habit Tracker</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="hero">
+        <p class="eyebrow">Local Habit Tracker</p>
+        <h1>Keep the list small. Keep the streak alive.</h1>
+        <p class="hero-copy">Track habits locally in one browser tab with a tiny macOS-friendly setup.</p>
+      </header>
+
+      <section class="panel">
+        <form id="habit-form" class="habit-form">
+          <label for="habit-name" class="label">New habit</label>
+          <div class="input-row">
+            <input id="habit-name" name="name" type="text" maxlength="80" placeholder="Drink water" required>
+            <button type="submit">Add Habit</button>
+          </div>
+          <p id="form-message" class="message" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="panel">
+        <div class="section-head">
+          <h2>Today</h2>
+          <p id="habit-count" class="meta"></p>
+        </div>
+        <ul id="habit-list" class="habit-list"></ul>
+        <p id="empty-state" class="empty-state">No habits yet. Add one above to start tracking.</p>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
